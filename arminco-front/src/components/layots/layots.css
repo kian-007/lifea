@@ -13,7 +13,7 @@
 
 .app .isHome {
     background-color: #f8f6f2;
-    background-image: url('homePic.png');
+    background-image: url('/homePic.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
