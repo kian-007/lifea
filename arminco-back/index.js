@@ -48,11 +48,11 @@ const BLOB_BASE_URL = "https://xc5slliiu7suh7jh.public.blob.vercel-storage.com";
 
 const songs = [
   "01 Strangers By Nature.mp3",
-  "02 Cry Your Heart Out.mp3",
-  "03 Oh My God.mp3",
-  "04 Can I Get It.mp3",
-  "05 I Drink Wine.mp3",
-  "06 All Night Parking (Interlude).mp3",
+  "04 Cry Your Heart Out.mp3",
+  "05 Oh My God.mp3",
+  "06 Can I Get It.mp3",
+  "07 I Drink Wine.mp3",
+  "08 All Night Parking (Interlude).mp3",
 ];
 
 app.get("/", (req, res) => {
