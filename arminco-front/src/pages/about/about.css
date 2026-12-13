@@ -1,0 +1,26 @@
+.about {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    text-align: justify;
+    gap: 15px;
+    line-height: 1.8;
+    opacity: 0;
+    transition: opacity .8s ease-out;
+}
+
+.about.loaded {
+    opacity: 1;
+}
+
+.about p {
+    text-align: justify;
+}
+
+.aboutLogo {
+    float: right;
+    width: 250px;
+    margin: 0 0 0 25px;
+}

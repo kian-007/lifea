@@ -1,0 +1,55 @@
+.music {
+    width: 90%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: -70px;
+    margin-bottom: 100px;
+    /* background-color: #b9c1b2; */
+}
+
+.musicContainer {
+    width: 60%;
+    height: 90%;
+    background-color: #bfc8d0;
+    /* border-top: 4px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.musicIncludes {
+    width: 100%;
+    height: auto;
+    background-color: snow;
+    align-self: center;
+    justify-self: center;
+}
+
+.musicIncludes ul li {
+    cursor: pointer;
+    transition: color 0.2s;
+    font-size: 2ch;
+    line-height: 2.2;
+}
+
+.musicIncludes ul li::marker {
+    /* content: "♪ "; */
+    content: "▶ ";
+    color: #a32a29;
+}
+
+.musicIncludes ul .playing {
+    font-weight: bold;
+}
+
+.musicIncludes ul .playing::marker {
+    content: "⏸ ";
+}
+
+.musicIncludes ul li:hover {
+    font-weight: bold;
+}
