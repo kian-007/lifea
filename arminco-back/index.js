@@ -18,6 +18,10 @@ const musicDir = path.join(__dirname, "musicSource");
 
 app.use("/music", express.static(musicDir));
 
+app.get("/", (req, res) => {
+  res.json({ message: "API is running" });
+});
+
 app.get("/api/songs", (req, res) => {
   const files = fs
     .readdirSync(musicDir)
