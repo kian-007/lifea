@@ -35,7 +35,6 @@
 
 
 
-
 const express = require("express");
 const cors = require("cors");
 const app = express();
@@ -45,20 +44,19 @@ const allowedOrigins = ["http://localhost:5173", CLIENT_URL].filter(Boolean);
 
 app.use(cors({ origin: allowedOrigins, credentials: true }));
 
-// Replace with your real Blob store address
-const BLOB_BASE_URL = "https://STORE-ID.public.blob.vercel-storage.com";
+const BLOB_BASE_URL = "https://xc5slliiu7suh7jh.public.blob.vercel-storage.com";
 
 const songs = [
-  "01-Strangers-By-Nature.mp3",
-  "02-Easy-On-Me.mp3",
-  "03-My-Little-Love.mp3",
-  "04-Cry-Your-Heart-Out.mp3",
-  "05-Oh-My-God.mp3",
-  "06-Can-I-Get-It.mp3",
-  "07-I-Drink-Wine.mp3",
-  "08-All-Night-Parking-Interlude.mp3",
-  "09-Woman-Like-Me.mp3",
-  "10-Hold-On.mp3",
+  "01 Strangers By Nature.mp3",
+  "02 Easy On Me.mp3",
+  "03 My Little Love.mp3",
+  "04 Cry Your Heart Out.mp3",
+  "05 Oh My God.mp3",
+  "06 Can I Get It.mp3",
+  "07 I Drink Wine.mp3",
+  "08 All Night Parking (Interlude).mp3",
+  "09 Woman Like Me.mp3",
+  "10 Hold On.mp3",
 ];
 
 app.get("/", (req, res) => {
