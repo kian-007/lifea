@@ -1,0 +1,46 @@
+.contact {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.contactForm {
+    width: 100%;
+    max-width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contactForm input,
+.contactForm textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.contactForm button {
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #aecf91;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.contactForm button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.contactForm .success {
+    color: #2e7d32;
+}
+
+.contactForm .error {
+    color: #c62828;
+}
