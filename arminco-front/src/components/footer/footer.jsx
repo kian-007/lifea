@@ -21,6 +21,13 @@ const Footer = () => {
         >
           <FaTelegramPlane size={24} />
         </a>
+        {/* <a
+          href="https://ble.ir/lifeacompany"
+          className="footer-link"
+          target="_blank"
+        >
+          <SiAparat size={24} />
+        </a> */}
         <a
           href="https://www.youtube.com/@lifeacompany"
           className="footer-link"
@@ -29,7 +36,7 @@ const Footer = () => {
           <FaYoutube size={24} />
         </a>
         <a
-          href="https://www.aparat.com/shorts/user/lifeacompany/shorts"
+          href="https://www.aparat.com/lifeacompany/short-videos"
           className="footer-link"
           target="_blank"
         >
