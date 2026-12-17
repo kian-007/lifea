@@ -44,7 +44,7 @@ const Footer = () => {
         </a>
       </div>
       <div className="rightFooter">
-        <span>Developed by Kian</span>
+        <span>Developed by &#10084;</span>
       </div>
     </div>
   );
