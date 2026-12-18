@@ -78,7 +78,14 @@ function Contact() {
 
         <span>
           or Email us:{" "}
-          <Link className="email-link">Lifecompanylifecompany@gmail.com</Link>
+          <a
+            href="https://mail.google.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="email-link"
+          >
+            Lifecompanylifecompany@gmail.com
+          </a>
         </span>
       </form>
     </div>
