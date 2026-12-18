@@ -45,3 +45,13 @@
 .contactForm .error {
     color: #c62828;
 }
+
+.email-link {
+    text-decoration: none;
+    color: #333;
+}
+
+.email-link:hover {
+    color: #0070f3;
+    text-decoration: underline;
+}

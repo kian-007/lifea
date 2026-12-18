@@ -21,13 +21,13 @@ const Footer = () => {
         >
           <FaTelegramPlane size={24} />
         </a>
-        {/* <a
+        <a
           href="https://ble.ir/lifeacompany"
           className="footer-link"
           target="_blank"
         >
-          <SiAparat size={24} />
-        </a> */}
+          <img className="baleLogo" src="bale.jpg" alt="bale Logo" />
+        </a>
         <a
           href="https://www.youtube.com/@lifeacompany"
           className="footer-link"

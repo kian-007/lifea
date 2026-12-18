@@ -33,4 +33,7 @@
     .leftFooter .footer-link:hover {
         color: crimson;
     }
+    .baleLogo {
+        width: 60px;
+    }
 }

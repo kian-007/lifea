@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import "./contact.css";
 
 const API_URL = import.meta.env.VITE_API_URL;
@@ -68,6 +69,17 @@ function Contact() {
           {loading ? "Sending..." : "Send"}
         </button>
         {status.text && <p className={status.type}>{status.text}</p>}
+
+        <span
+          style={{ alignSelf: "center", color: "rgba(155, 154, 154, 0.318)" }}
+        >
+          ______________________________________
+        </span>
+
+        <span>
+          or Email us:{" "}
+          <Link className="email-link">Lifecompanylifecompany@gmail.com</Link>
+        </span>
       </form>
     </div>
   );

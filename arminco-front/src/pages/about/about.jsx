@@ -12,23 +12,23 @@ const About = () => {
     <div className="about" ref={aboutRef}>
       <p>
         <img className="aboutLogo" src="logo.jpg" alt="Company Logo" />
-        LIFE A Company Architecture shaped by ideas, grounded in human
-        experience. At LIFE A Company, we see architecture as more than the
-        creation of form. It is a process of questioning, interpreting context,
-        and transforming complexity into meaningful spatial experiences. By
-        bringing together contrasting ideas, materials, traditions, and
-        technologies, we seek to create architecture that responds to its
-        surroundings while offering a distinct perspective on contemporary life.
-        Through a collaborative team of skilled professionals, we carry each
-        project from its initial concept to a coherent, carefully developed
-        design. As an architect and designer, I approach every project with
-        curiosity, critical thinking, and a focus on the relationship between
-        space and human experience. My work moves between concept development,
-        form-making, architecture, and interior design, exploring how light,
-        material, proportion, and atmosphere shape the way we inhabit a space.
-        For me, architecture is not simply about what we see, but what we feel,
-        understand, and experience. It is an ongoing pursuit of ideas that turn
-        challenges into possibilities and spaces into lasting experiences.
+        LIFE A | Architecture & Design Beyond Design, Creating Better Ways of
+        Living. At LIFE A, we believe architecture is more than designing
+        buildings; it is the art and science of shaping spaces around people,
+        their needs, and the way they experience life. Our multidisciplinary
+        team brings together creativity, architectural expertise, technical
+        knowledge, and contemporary design approaches to transform ideas into
+        meaningful spaces. From architectural concepts, planning, and villa
+        design to interior architecture, facade design, landscape design,
+        renovation, 3D visualization, and construction, we provide integrated
+        solutions tailored to each project's vision, context, and purpose. Every
+        project begins with understanding. We carefully consider functionality,
+        spatial experience, natural light, materials, environmental conditions,
+        and aesthetic quality to create designs that are not only visually
+        distinctive but also practical, sustainable, and timeless. Our vision is
+        to create architecture that goes beyond appearance — spaces that
+        inspire, connect, and enhance the quality of life. LIFE A — Where Vision
+        Becomes Space.
       </p>
       <p style={{ alignSelf: "center" }}>
         <span
@@ -38,27 +38,22 @@ const About = () => {
         </span>
       </p>
       <p dir="rtl">
-        من یک معمار و طراح هستم که با این باور پیش می‌روم که معماری معنادار
-        فراتر از بیان بصری است. این در مورد شکل دادن به فضاهایی است که وضوح
-        مفهومی، هوش عملکردی، حساسیت به مصالح و تجربه انسانی را متعادل می‌کنند.
-        رویکرد من با یک ایده آغاز می‌شود و آن را به یک دیدگاه معماری منسجم تبدیل
-        می‌کند. از طریق توسعه مفهوم، فرم‌سازی، برنامه‌ریزی فضایی و طراحی دقیق،
-        رابطه بین معماری، زمینه آن و افرادی که آن را تجربه می‌کنند را بررسی
-        می‌کنم. هر پروژه فرصتی برای خلق چیزی متمایز، هدفمند و ماندگار است. کار
-        من شامل معماری مسکونی، ویلاها، فضاهای تجاری، مهمان‌نوازی، رستوران‌ها،
-        کافه‌ها، طراحی داخلی، چشم‌انداز و نوسازی است. با ادغام تفکر طراحی معاصر
-        با فناوری‌های نوظهور، روش‌های پارامتریک، گردش‌های کاری با کمک هوش مصنوعی
-        و استراتژی‌های پایدار، به دنبال امکانات جدیدی برای معماری هستم - بدون
-        اینکه از ویژگی‌های اساسی که فضاها را معنادار می‌کنند، غافل شوم: نور،
-        تناسب، مصالح، جو و ارتباط انسانی. پشت هر پروژه موفق، یک فرآیند قوی و یک
-        تیم توانمند وجود دارد. من با تیمی از متخصصان ماهر همکاری می‌کنم که تخصص،
-        دقت و تعهد تخصصی را در هر مرحله از فرآیند طراحی به ارمغان می‌آورند. از
-        مفهوم اولیه تا ارائه نهایی و مستندسازی پروژه، ما به طور مشترک برای توسعه
-        راه‌حل‌های متفکرانه، حفظ انسجام طراحی و ارائه کار با استاندارد حرفه‌ای
-        بالا همکاری می‌کنیم. برای من، معماری صرفاً طراحی ساختمان‌ها نیست. بلکه
-        درک نیازها، به چالش کشیدن فرضیات و تبدیل ایده‌ها به تجربیات فضایی است که
-        زندگی روزمره را غنی می‌کند. هر پروژه با یک سوال آغاز می‌شود، از طریق
-        کاوش تکامل می‌یابد و از طریق تعهد مشترک به طراحی عالی شکل می‌گیرد.
+        LIFE A | معماری و طراحی فراتر از طراحی، خلق شیوه‌ای بهتر برای زندگی. در
+        LIFE A، ما معماری را فراتر از طراحی ساختمان می‌دانیم؛ معماری از نگاه ما
+        هنر و دانش شکل‌دهی به فضاهایی است که با انسان، نیازهای او و شیوه تجربه
+        زندگی ارتباطی عمیق دارند. تیم تخصصی ما با تلفیق خلاقیت، دانش معماری،
+        مهارت‌های فنی و رویکردهای نوین طراحی، ایده‌ها را به فضاهایی معنادار،
+        کاربردی و ماندگار تبدیل می‌کند. از ایده‌پردازی و طراحی معماری، تهیه پلان
+        و طراحی ویلا گرفته تا طراحی داخلی، طراحی نما، محوطه‌سازی، بازسازی، تجسم
+        سه‌بعدی و اجرای پروژه، مجموعه‌ای یکپارچه از خدمات تخصصی را متناسب با
+        چشم‌انداز، نیازها و ویژگی‌های هر پروژه ارائه می‌دهیم. هر پروژه برای ما
+        با شناخت و درک دقیق آغاز می‌شود. عملکرد فضا، تجربه حضور انسان، نور
+        طبیعی، انتخاب مصالح، شرایط محیطی و کیفیت بصری، از جمله عواملی هستند که
+        در فرآیند طراحی با دقت مورد بررسی قرار می‌گیرند تا نتیجه نهایی علاوه بر
+        زیبایی و تمایز، پاسخگوی نیازهای واقعی و اصول پایداری نیز باشد. چشم‌انداز
+        ما خلق معماری‌ای است که فراتر از ظاهر حرکت می‌کند؛ فضاهایی که
+        الهام‌بخش‌اند، ارتباط می‌آفرینند و کیفیت زندگی را ارتقا می‌دهند. LIFE A؛
+        جایی که چشم‌انداز، به فضا تبدیل می‌شود.
       </p>
     </div>
   );
