@@ -26,7 +26,7 @@ const Footer = () => {
           className="footer-link"
           target="_blank"
         >
-          <img className="baleLogo" src="bale.jpg" alt="bale Logo" />
+          <img className="baleLogo" src="bale.png" alt="bale Logo" />
         </a>
         <a
           href="https://www.youtube.com/@lifeacompany"
