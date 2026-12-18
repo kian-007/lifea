@@ -1,5 +1,5 @@
 :root {
-    --text: #1f1e22;
+    --text: #2b2a30;
     --text-h: #08060d;
     --bg: #fff;
     --border: #e5e4e7;
@@ -28,7 +28,7 @@
 
 @media (prefers-color-scheme: dark) {
      :root {
-        --text: #9ca3af;
+        --text: #2b2a30;
         --text-h: #f3f4f6;
         --bg: #16171d;
         --border: #2e303a;
