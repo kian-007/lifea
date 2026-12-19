@@ -27,12 +27,14 @@
 .projectItems .submenu .sub-link {
     display: block;
     text-decoration: none;
-    color: snow;
-    font-weight: 400;
+    color: #313131;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.8;
 }
 
 .projectItems .submenu .sub-link:hover {
-    color: black;
+    color: snow;
 }
 
 .projectItems .submenu .sub-link small {
