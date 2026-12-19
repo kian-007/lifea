@@ -20,6 +20,14 @@
     /* opacity: 1; */
 }
 
+.app .isProjects {
+    background-color: #f8f6f2;
+    background-image: url('/unsplash-smoke.jpg');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    /* background-position: center; */
+}
+
 @keyframes backgroundFadeIn {
     from {
         opacity: 0;

@@ -7,9 +7,12 @@ import { useLocation, Outlet } from "react-router-dom";
 const Layots = ({ children }) => {
   const { pathname } = useLocation();
   const isHome = pathname === "/home" || pathname === "/";
+  const isProjects = pathname === "/projects";
 
   return (
-    <div className={`layots ${isHome ? "isHome" : ""}`}>
+    <div
+      className={`layots ${isHome ? "isHome" : ""} ${isProjects ? "isProjects" : ""}`}
+    >
       <Header />
       {children}
       <Footer />

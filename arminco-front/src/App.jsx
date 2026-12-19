@@ -1,6 +1,13 @@
 import React from "react";
 import "./App.css";
-import { Layots, Home, About, MusicPage, Contact } from "./components";
+import {
+  Layots,
+  Home,
+  About,
+  MusicPage,
+  Contact,
+  Projects,
+} from "./components";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { MusicProvider, useMusic } from "./contexts/musicContext";
 
@@ -34,7 +41,7 @@ function App() {
               <Route path="/about" element={<About />} />
               <Route path="/music" element={<MusicPage />} />
               <Route path="/contact" element={<Contact />} />
-              {/* <Route path="/" element={<Project />} /> */}
+              <Route path="/projects" element={<Projects />} />
             </Routes>
             <Player />
           </Layots>

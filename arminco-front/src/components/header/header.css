@@ -47,34 +47,4 @@
         font-size: 15px;
         font-style: italic;
     }
-    .menu-item {
-        position: relative;
-    }
-    .menu-item .submenu {
-        position: absolute;
-        top: 100%;
-        left: 0;
-        list-style: none;
-        padding: 0;
-        max-height: 0;
-        width: 200px;
-        overflow: hidden;
-        transition: max-height 0.3s;
-        background: linear-gradient(to top, rgb(142, 141, 141) 70%, rgb(215, 206, 206) 100%);
-        border-radius: 0 0 7px 7px;
-    }
-    .menu-item .submenu .sub-link {
-        text-decoration: none;
-        color: #3e3e3e;
-        font-weight: 400;
-        &:hover {
-            color: black;
-        }
-    }
-    .menu-item:hover .submenu {
-        max-height: 500px;
-        & li:hover {
-            border-bottom: 1px solid #313131;
-        }
-    }
 }
