@@ -6,7 +6,40 @@ import "./header.css";
 const Header = () => {
   const { pathname } = useLocation();
   const isHome = pathname === "/home" || pathname === "/";
-  // const isAbout = pathname === "/about";
+
+  const projectItems = [
+    {
+      label: "Residential",
+      fa: "مسکونی و ویلا",
+      path: "/projects/residential",
+    },
+    { label: "Commercial", fa: "تجاری و اداری", path: "/projects/commercial" },
+    {
+      label: "Interior Design",
+      fa: "طراحی داخلی",
+      path: "/projects/interior-design",
+    },
+    {
+      label: "Landscape",
+      fa: "محوطه‌سازی و طراحی منظر",
+      path: "/projects/landscape",
+    },
+    {
+      label: "Renovation",
+      fa: "بازسازی و نوسازی",
+      path: "/projects/renovation",
+    },
+    {
+      label: "Concept Design",
+      fa: "طراحی مفهومی",
+      path: "/projects/concept-design",
+    },
+    {
+      label: "Facade Design",
+      fa: "طراحی نما",
+      path: "/projects/facade-design",
+    },
+  ];
 
   useEffect(() => {
     if (!isHome) return;
@@ -21,17 +54,6 @@ const Header = () => {
     return () => window.removeEventListener("scroll", handleScroll);
   }, [isHome]);
 
-  // useEffect(() => {
-  //   const header = document.querySelector(".header");
-  //   if (!isAbout) {
-  //     header.classList.remove("isAbout");
-  //     return;
-  //   } else {
-  //     const header = document.querySelector(".header");
-  //     header.classList.add("isAbout");
-  //   }
-  // }, [isAbout]);
-
   return (
     <div className="header">
       <div id="navbar">
@@ -40,11 +62,23 @@ const Header = () => {
             Home
           </Link>
         </p>
-        <p>
-          <Link to="/project" className="header-link">
-            Project
-          </Link>
-        </p>
+        <div className="menu-item">
+          <p>
+            <Link className="header-link">Project</Link>
+          </p>
+
+          <ul className="submenu">
+            {projectItems.map((item) => (
+              <li key={item.path}>
+                <Link to={item.path} className="sub-link">
+                  {item.label}
+                  <br />
+                  <small style={{ fontSize: "10px" }}>{item.fa}</small>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
         <p>
           <Link to="/about" className="header-link">
             About
