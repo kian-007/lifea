@@ -29,6 +29,13 @@
     /* background: linear-gradient(180deg, #F8F6F2 0%, #BFC8D0 60%, #B9C1B2 100%); */
 }
 
+.app .isMusic {
+    background-color: #f8f6f2;
+    background-image: url('/music.png');
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+
 @keyframes backgroundFadeIn {
     from {
         opacity: 0;

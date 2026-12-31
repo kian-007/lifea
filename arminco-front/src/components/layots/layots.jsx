@@ -8,10 +8,11 @@ const Layots = ({ children }) => {
   const { pathname } = useLocation();
   const isHome = pathname === "/home" || pathname === "/";
   const isProjects = pathname === "/projects";
+  const isMusic = pathname === "/music";
 
   return (
     <div
-      className={`layots ${isHome ? "isHome" : ""} ${isProjects ? "isProjects" : ""}`}
+      className={`layots ${isHome ? "isHome" : ""} ${isProjects ? "isProjects" : ""} ${isMusic ? "isMusic" : ""}`}
     >
       <Header />
       {children}
