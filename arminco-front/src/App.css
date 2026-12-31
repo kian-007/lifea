@@ -21,6 +21,9 @@
                 }
                 
                 @media (max-width: 600px) {
+                    .app .isMusic {
+                        background-size: 150% 100% !important;
+                    }
                     .app .musicContainer {
                         width: 100%;
                     }
